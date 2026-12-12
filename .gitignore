@@ -1,0 +1,14 @@
+# Material local de apoyo y ficheros de enunciado (no subir al repositorio)
+APUNTES/
+Linux_basico/
+*.pdf
+correos.txt
+nombres.txt
+registros.log.txt
+salarios.txt
+trabajadores.txt
+
+# Archivos temporales y del sistema
+.DS_Store
+Thumbs.db
+*.tmp
