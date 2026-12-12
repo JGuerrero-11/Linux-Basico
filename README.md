@@ -20,9 +20,9 @@ Documentación técnica, apuntes teóricos y prácticas de **Administración de 
 | :-: | :--- | :--- | :---: |
 | 01 | [`01_introduccion_linux.md`](01_introduccion_linux.md) | Qué es Linux, el kernel, distribuciones y arquitectura básica (FHS). | Completo |
 | 02 | [`02_resumen_comandos.md`](02_resumen_comandos.md) | Chuleta técnica de comandos por categorías con sintaxis y ejemplos reales. | Completo |
-| 03 | [`03_practica1_repaso_linux.md`](03_practica1_repaso_linux.md) | Práctica 1: Repaso general de comandos, permisos, filtros y administración básica. | Pendiente |
-| 04 | [`04_practica2_discos_red_remota.md`](04_practica2_discos_red_remota.md) | Práctica 2: Administración de discos, configuración de red y acceso remoto (SSH). | Pendiente |
-| 05 | [`05_practica3_rocky_linux.md`](05_practica3_rocky_linux.md) | Práctica 3: Despliegue y administración básica sobre Rocky Linux. | Pendiente |
+| 03 | [`03_practica1_repaso_linux.md`](03_practica1_repaso_linux.md) | Práctica 1: Repaso general de comandos, permisos, filtros y administración básica. | Completo |
+| 04 | [`04_practica2_discos_red_remota.md`](04_practica2_discos_red_remota.md) | Práctica 2: Administración de discos, configuración de red y acceso remoto (SSH). | Completo |
+| 05 | [`05_practica3_rocky_linux.md`](05_practica3_rocky_linux.md) | Práctica 3: Despliegue y administración básica sobre Rocky Linux. | Completo |
 | 06 | [`06_bibliografia.md`](06_bibliografia.md) | Fuentes oficiales, manuales técnicos y documentación de referencia. | Completo |
 
 ---

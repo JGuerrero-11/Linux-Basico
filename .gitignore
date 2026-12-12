@@ -2,6 +2,7 @@
 APUNTES/
 Linux_basico/
 *.pdf
+!Linux_Basico_JGuerrero.pdf
 correos.txt
 nombres.txt
 registros.log.txt

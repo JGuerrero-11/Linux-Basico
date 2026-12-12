@@ -31,6 +31,14 @@ Recopilación de documentación oficial y referencias técnicas empleadas para l
   [https://www.openssh.com/manual.html](https://www.openssh.com/manual.html)
 - **The Linux `man-pages` project (páginas de manual estándar):**  
   [https://man7.org/linux/man-pages/](https://man7.org/linux/man-pages/)
+- **DNF Documentation (gestor de paquetes en Rocky Linux / RHEL):**  
+  [https://dnf.readthedocs.io/](https://dnf.readthedocs.io/)
+- **RPM Package Manager Documentation:**  
+  [https://rpm.org/documentation.html](https://rpm.org/documentation.html)
+- **Fedora EPEL (Extra Packages for Enterprise Linux):**  
+  [https://docs.fedoraproject.org/en-US/epel/](https://docs.fedoraproject.org/en-US/epel/)
+- **NetworkManager Documentation (`nmcli` y `nmtui`):**  
+  [https://networkmanager.dev/docs/](https://networkmanager.dev/docs/)
 
 ---
 
