@@ -26,9 +26,9 @@ Se ha creado la máquina virtual **`Debian-Hanoi`** en Oracle VirtualBox (40 GB 
 
 Durante la instalación se crearon los usuarios **`usuario`** y **`root`**.
 
-![Configuración del nombre de máquina Debian-Hanoi en VirtualBox](img/Captura%20de%20pantalla%202026-12-12%20133335.png)
+![Configuración del nombre de máquina Debian-Hanoi en VirtualBox](img/p1_00a_vbox_debian.png)
 
-![Confirmación del particionado de discos en Debian 13](img/Captura%20de%20pantalla%202026-12-12%20140158.png)
+![Confirmación del particionado de discos en Debian 13](img/p1_00b_particionado.png)
 
 ### 1.4.- Servidor SSH. ¿Para qué se utiliza?
 
