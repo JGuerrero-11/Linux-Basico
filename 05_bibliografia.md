@@ -1,4 +1,4 @@
-# 06. Bibliografía y Fuentes Oficiales
+# 05. Bibliografía y Fuentes Oficiales
 
 Recopilación de documentación oficial y referencias técnicas empleadas para la elaboración de este repositorio.
 
@@ -37,8 +37,6 @@ Recopilación de documentación oficial y referencias técnicas empleadas para l
   [https://rpm.org/documentation.html](https://rpm.org/documentation.html)
 - **Fedora EPEL (Extra Packages for Enterprise Linux):**  
   [https://docs.fedoraproject.org/en-US/epel/](https://docs.fedoraproject.org/en-US/epel/)
-- **NetworkManager Documentation (`nmcli` y `nmtui`):**  
-  [https://networkmanager.dev/docs/](https://networkmanager.dev/docs/)
 
 ---
 
@@ -64,4 +62,4 @@ Recopilación de documentación oficial y referencias técnicas empleadas para l
 
 ---
 
-[⬅️ Anterior: Práctica 3](05_practica3_rocky_linux.md) · [Volver al índice](README.md)
+[⬅️ Anterior: Práctica 2](04_practica2_rocky_linux.md) · [Volver al índice](README.md)

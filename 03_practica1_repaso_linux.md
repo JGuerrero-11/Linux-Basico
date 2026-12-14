@@ -478,4 +478,4 @@ Al acceder desde el navegador del host a `http://192.168.0.142`, se visualiza la
 
 ---
 
-[⬅️ Volver al índice](README.md) · [Anterior: Resumen de comandos](02_resumen_comandos.md) · [Siguiente: Práctica 2](04_practica2_discos_red_remota.md)
+[⬅️ Volver al índice](README.md) · [Anterior: Resumen de comandos](02_resumen_comandos.md) · [Siguiente: Práctica 2](04_practica2_rocky_linux.md)
